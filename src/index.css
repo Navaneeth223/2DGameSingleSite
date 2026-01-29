@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --game-bg: #0f172a;
+  --game-primary: #3b82f6;
+  --game-secondary: #8b5cf6;
+  --game-accent: #f59e0b;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--game-bg);
+  color: white;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+canvas {
+  display: block;
+}
+
+.game-font {
+  font-family: 'Outfit', sans-serif;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+}
+
+/* GSAP Animations Utility */
+.gsap-reveal {
+  opacity: 0;
+  visibility: hidden;
+}
